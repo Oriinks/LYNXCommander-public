@@ -289,6 +289,16 @@ publiczne go nie słyszą, a gracz bez organizacji nie nadaje nim nigdzie.
 
 Ustawienia → **🩺 DIAGNOSTYKA** → **„WYŚLIJ RAPORT DIAGNOSTYCZNY”** spakuje logi i prześle je zespołowi razem ze zgłoszeniem. Błąd albo pomysł możesz też opisać przyciskiem **🐞 ZGŁOŚ BŁĄD** w Ustawieniach albo na stronie w **Pomoc i zgłoszenia**.
 
+### „Instalator albo nakładka pokazuje »Ordinal Not Found« albo »Entry Point Not Found« (np. d3d9.dll)”
+
+Okienko wskazuje plik Windows (np. `C:\WINDOWS\SYSTEM32\d3d9.dll`), ale przyczyną prawie zawsze jest inny program, który podpina się pod okna aplikacji, albo podmieniony plik systemowy.
+
+1. Zamknij programy, które podpinają się pod gry i okna, także z zasobnika obok zegara: nagrywanie i powtórki (Medal, Overwolf, nakładki NVIDIA i AMD), liczniki FPS (MSI Afterburner, RivaTuner), ReShade, Lossless Scaling, śledzenie wzroku (Tobii), dodatki audio (Nahimic, Sonic Studio). Spróbuj ponownie.
+2. Jeśli pomogło, włączaj je po kolei, aż błąd wróci. W ustawieniach tego programu wyłącz nakładkę albo przechwytywanie dla LYNX Commander.
+3. Sprawdź plik z komunikatu: prawy klik → Właściwości → Szczegóły. Firma ma być „Microsoft Corporation”. Jeśli nie jest albo kroki 1–2 nie pomogły: Wiersz polecenia jako administrator → `DISM /Online /Cleanup-Image /RestoreHealth`, potem `sfc /scannow` i restart komputera.
+4. Zaktualizuj Windows i sterownik karty graficznej.
+5. Zgłaszając problem, dołącz plik `%APPDATA%\LYNXCommander\logs\instalator.log`: instalator zapisuje w nim wynik testu grafiki i listę bibliotek innych programów, które podpięły się pod jego okno.
+
 ### „Logowanie przez Discord nie kończy się / wraca z błędem”
 
 1. Jeśli logujesz się z linku zaproszenia, sprawdź, czy jest aktualny (działa raz i 7 dni). Bez linku logowanie też działa: powstaje konto solo.
