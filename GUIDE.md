@@ -179,7 +179,12 @@ Skróty do reszty (skany, koło szybkiego wyboru, MobiGlass) ustawisz w zakładc
 
 2. **Mów.** Przytrzymaj **CapsLock** (albo skrót, który ustawiłeś). Pozostałe osoby w pokoju usłyszą Cię w Mumble.
 
-3. **Zmień status.** Na karcie **MÓJ STATUS** (albo w kole szybkiego wyboru) oznaczysz się jako *Engaging Target*, *Bingo Fuel*, *Damaged* itp. W organizacji zestaw zależy od Twojej rangi. Inni zobaczą to od razu na swoich ekranach.
+3. **Daj znać, co robisz.** W kole szybkiego wyboru (pole **STATUSY**) są trzy rodzaje wpisów:
+   - **status**, np. *Wracam do bazy* albo *Czekam na statek*: zostaje na Twoim kafelku w Statusie załogi, aż go zmienisz (drugi wybór tego samego wpisu go zdejmuje),
+   - **prośba**, np. *Potrzebuję: medyk*: woła załogę, świeci na Twoim kafelku i w „Kto potrzebuje pomocy”, a po 15 minutach gaśnie sama,
+   - **meldunek**, np. *Wróg w rejonie*: idzie raz jako komunikat do załogi i niczego nie zmienia.
+
+   Na karcie **MÓJ STATUS** w MobiGlass ustawisz, czym się zajmujesz (górnictwo, PvP, szukam party…). Widzą to znajomi i organizacja, a kafelek pokazuje to, gdy nie masz statusu z koła. W organizacji zestaw wpisów w kole zależy od Twojej rangi.
 
 4. **Skan IFF.** Gdy widzisz innego gracza, naciśnij skrót skanu (ustawisz go w ⌨️ SKRÓTY, na starcie jest pusty). Nakładka odczyta nick z ekranu, zapyta serwer i pokaże gracza razem z jego organizacjami. W organizacji dochodzi oznaczenie wróg/sojusznik według wspólnej listy; solo skaner pokazuje samego gracza.
 
